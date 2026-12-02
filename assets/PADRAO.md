@@ -50,7 +50,7 @@ Emoji do curso: 🤖 · Nome curto no nav: `WAT7D` · Nome completo: "Seu Funcio
         <span class="text-neutral-600">|</span>
         <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
         <span class="text-neutral-600">-</span>
-        <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+        <a href="https://ARCKHÉ AI" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
       </div>
       <div class="flex items-center space-x-1 sm:space-x-2 overflow-x-auto">
         <a href="REL/curso/trilha0/index.html" class="px-2.5 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T0</span><span class="hidden sm:inline">Preparaçêo</span></a>
