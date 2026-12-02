@@ -134,7 +134,7 @@ com ≥1 bloco copy-run com objetivo + bloco + como verificar (#30); cada concei
 ## 8. Estrutura de arquivos deste curso
 
 ```
-wat7d/
+arckhe-wat7d/
 ├── index.html
 ├── assets/{learn.css,learn.js,MANIFESTO.json,PADRAO.md,img/}
 └── curso/
