@@ -48,7 +48,7 @@ Emoji do curso: 🤖 · Nome curto no nav: `WAT7D` · Nome completo: "Seu Funcio
           <span class="font-bold text-lg hidden sm:inline">WAT7D</span>
         </a>
         <span class="text-neutral-600">|</span>
-        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">Arckhé</a>
+        <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ</a>
         
       </div>
       <div class="flex items-center space-x-1 sm:space-x-2 overflow-x-auto">
